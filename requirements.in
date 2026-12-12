@@ -1,0 +1,14 @@
+pandas
+numpy
+yfinance
+requests
+sqlalchemy
+pymysql
+python-dotenv
+matplotlib
+seaborn
+scikit-learn
+streamlit
+ipykernel
+pytest
+openai
